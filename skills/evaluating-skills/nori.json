@@ -1,0 +1,6 @@
+{
+  "name": "evaluating-skills",
+  "version": "0.1.0",
+  "description": "Evaluates whether an agent skill is effective by analyzing threads where it was used. Use when asked to review a skill, assess skill quality, or improve an existing skill's design.",
+  "registryURL": "https://noriskillsets.dev"
+}
