@@ -1,0 +1,6 @@
+{
+  "name": "running-retrospectives",
+  "version": "1.0.0",
+  "description": "Analyzes a completed agent thread to identify process improvements. Use when asked to run a retrospective on a thread, review how a thread went, or improve agent workflows based on past work.",
+  "registryURL": "https://noriskillsets.dev"
+}
